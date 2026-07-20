@@ -122,8 +122,9 @@ do
   --  Schedule the setting after `UiEnter` because it can increase startup-time.
   --  Remove this option if you want your OS clipboard to remain independent.
   --  See `:help 'clipboard'`
-  vim.schedule(function() vim.o.clipboard = 'unnamedplus' end)
-
+  --vim.schedule(function() vim.o.clipboard = 'unnamedplus' end)
+  vim.g.clipboard = 'osc52'
+  vim.opt.clipboard = "unnamedplus"
   -- Enable break indent
   vim.o.breakindent = true
 
@@ -976,7 +977,7 @@ do
   -- NOTE: You can add your own plugins, configuration, etc from `lua/custom/plugins/*.lua`
   --
   --  Uncomment the following line and add your plugins to `lua/custom/plugins/*.lua` to get going.
-  -- require 'custom.plugins'
+  require 'custom.plugins'
 end
 
 -- The line beneath this is called `modeline`. See `:help modeline`

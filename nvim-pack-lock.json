@@ -163,6 +163,11 @@
       "rev": "6fa6b57cda8459e1e4b2ca34df702f55242f4e4d",
       "src": "https://github.com/mbbill/undotree"
     },
+    "vim-language-nextflow": {
+      "rev": "d01f1ccaf8db1d9ed5fbacceddbb7735429e6062",
+      "src": "https://github.com/nextflow-io/vim-language-nextflow",
+      "version": "'d01f1ccaf8db1d9ed5fbacceddbb7735429e6062'"
+    },
     "vim-visual-multi": {
       "rev": "a6975e7c1ee157615bbc80fc25e4392f71c344d4",
       "src": "https://github.com/mg979/vim-visual-multi"
